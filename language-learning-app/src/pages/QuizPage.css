@@ -1,0 +1,144 @@
+/* Quiz Page Styles */
+
+/* Overall container for the Quiz page */
+.quizpage-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #f9f9f9;
+    padding: 50px 20px;
+    min-height: 100vh;
+  }
+  
+  /* Quiz title */
+  .quizpage-container h1 {
+    font-size: 2.5rem;
+    color: #333;
+    margin-bottom: 40px;
+    text-align: center;
+  }
+  
+  /* Question container */
+  .question-container {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 800px;
+    text-align: center;
+  }
+  
+  /* Question text */
+  .question-container h2 {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    color: #0077b6;
+  }
+  
+  /* Options container */
+  .options-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  /* Individual option button */
+  .option-btn {
+    background-color: #0077b6;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .option-btn:hover {
+    background-color: #005f8b;
+  }
+  
+  .option-btn:active {
+    background-color: #003f5c;
+  }
+  
+  /* Feedback section for correct/incorrect answers */
+  .feedback-container {
+    margin-top: 30px;
+    font-size: 1.2rem;
+    color: #333;
+  }
+  
+  .correct {
+    color: green;
+  }
+  
+  .incorrect {
+    color: red;
+  }
+  
+  /* Navigation buttons (Next / Submit) */
+  .navigation-buttons {
+    margin-top: 40px;
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    max-width: 800px;
+  }
+  
+  .navigation-buttons button {
+    padding: 15px 30px;
+    font-size: 1.2rem;
+    background-color: #0077b6;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .navigation-buttons button:hover {
+    background-color: #005f8b;
+  }
+  
+  .navigation-buttons button:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+  }
+  
+  /* Footer section */
+  .footer-section {
+    margin-top: 50px;
+    text-align: center;
+    color: #888;
+    font-size: 0.9rem;
+  }
+  
+  /* Responsive design for smaller screens */
+  @media (max-width: 768px) {
+    .quizpage-container h1 {
+      font-size: 2rem;
+    }
+  
+    .question-container {
+      padding: 20px;
+      width: 90%;
+    }
+  
+    .question-container h2 {
+      font-size: 1.5rem;
+    }
+  
+    .option-btn {
+      font-size: 1rem;
+      padding: 10px;
+    }
+  
+    .navigation-buttons button {
+      font-size: 1rem;
+      padding: 12px 25px;
+    }
+  }
+  

@@ -1,0 +1,75 @@
+/* Navbar Styles */
+
+/* Container for the entire navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 30px;
+    background-color: #0077b6;  /* Navbar background color */
+    color: white;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  }
+  
+  /* Logo styling */
+  .navbar .logo a {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+  }
+  
+  .navbar .logo a:hover {
+    color: #ffcc00; /* Gold color on hover */
+  }
+  
+  /* Navbar links container */
+  .navbar .nav-links {
+    display: flex;
+    gap: 20px; /* Space between links */
+  }
+  
+  /* Individual link styling */
+  .navbar .nav-links a {
+    font-size: 1.2rem;
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s ease;
+  }
+  
+  /* Hover effect for links */
+  .navbar .nav-links a:hover {
+    color: #ffcc00; /* Gold color on hover */
+  }
+  
+  /* Responsive design for mobile */
+  @media (max-width: 768px) {
+    .navbar {
+      padding: 15px 20px;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+  
+    .navbar .logo a {
+      font-size: 1.5rem;
+    }
+  
+    .navbar .nav-links {
+      flex-direction: column;
+      width: 100%;
+      margin-top: 15px;
+    }
+  
+    .navbar .nav-links a {
+      font-size: 1.1rem;
+      padding: 10px 0;
+      width: 100%;
+      text-align: left;
+    }
+  
+    .navbar .nav-links a:hover {
+      background-color: #005f8b; /* Darker blue on hover for mobile */
+      color: white;
+    }
+  }
+  

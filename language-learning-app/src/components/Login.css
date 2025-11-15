@@ -1,0 +1,99 @@
+/* Login Page Styles */
+
+/* Overall container for the Login page */
+.login-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+    background-color: #f2f2f2;
+    min-height: 100vh;
+  }
+  
+  .login-container h1 {
+    font-size: 2.5rem;
+    color: #333;
+    margin-bottom: 20px;
+  }
+  
+  /* Form styling */
+  .login-form {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+  }
+  
+  /* Input fields */
+  .login-form input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+    box-sizing: border-box;
+  }
+  
+  /* Button styling */
+  .login-form .btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #0077b6;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .login-form .btn:hover {
+    background-color: #005f8b;
+  }
+  
+  /* Links */
+  .login-form .link {
+    display: block;
+    margin-top: 15px;
+    text-align: center;
+    font-size: 0.9rem;
+    color: #0077b6;
+    text-decoration: none;
+  }
+  
+  .login-form .link:hover {
+    text-decoration: underline;
+  }
+  
+  /* Error message styling */
+  .error-message {
+    color: red;
+    font-size: 1rem;
+    margin-top: 10px;
+    text-align: center;
+  }
+  
+  /* Responsive design for smaller screens */
+  @media (max-width: 768px) {
+    .login-container h1 {
+      font-size: 2rem;
+    }
+  
+    .login-form {
+      padding: 20px;
+      width: 90%;
+    }
+  
+    .login-form input {
+      font-size: 0.9rem;
+    }
+  
+    .login-form .btn {
+      font-size: 1rem;
+    }
+  }
+  

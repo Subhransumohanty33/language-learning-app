@@ -1,0 +1,114 @@
+/* Quiz Page Styles */
+
+/* Container for the entire quiz page */
+.quiz-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 30px 20px;
+    background-color: #f9f9f9;
+    min-height: 100vh;
+  }
+  
+  /* Quiz title */
+  .quiz-container h1 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 30px;
+  }
+  
+  /* Question section */
+  .quiz-question {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 800px;
+    margin-bottom: 30px;
+  }
+  
+  /* Question text */
+  .quiz-question h2 {
+    font-size: 1.5rem;
+    color: #0077b6;
+    margin-bottom: 20px;
+  }
+  
+  /* Answer choices */
+  .quiz-options {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .quiz-options li {
+    background-color: #fff;
+    border: 1px solid #ccc;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1.1rem;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+  }
+  
+  /* Hover effect for answer choices */
+  .quiz-options li:hover {
+    background-color: #0077b6;
+    color: white;
+    transform: scale(1.05);
+  }
+  
+  /* Disabled or selected answer option */
+  .quiz-options li.selected {
+    background-color: #ffcc00;
+    color: white;
+    pointer-events: none;
+  }
+  
+  /* Navigation buttons */
+  .quiz-buttons {
+    display: flex;
+    gap: 20px;
+    margin-top: 30px;
+  }
+  
+  .quiz-buttons .btn {
+    padding: 12px 25px;
+    background-color: #0077b6;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .quiz-buttons .btn:hover {
+    background-color: #005f8b;
+  }
+  
+  /* Responsive design for smaller screens */
+  @media (max-width: 768px) {
+    .quiz-container h1 {
+      font-size: 2rem;
+    }
+  
+    .quiz-question h2 {
+      font-size: 1.2rem;
+    }
+  
+    .quiz-options li {
+      font-size: 1rem;
+      padding: 10px;
+    }
+  
+    .quiz-buttons .btn {
+      font-size: 1rem;
+      padding: 10px 20px;
+    }
+  }
+  

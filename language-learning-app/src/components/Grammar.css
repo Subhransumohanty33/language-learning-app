@@ -1,0 +1,101 @@
+/* Grammar Page Styles */
+
+/* Overall container for the Grammar page */
+.grammar-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 20px;
+    background-color: #f9f9f9;
+    min-height: 100vh;
+  }
+  
+  .grammar-container h1 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 20px;
+  }
+  
+  .grammar-container p {
+    font-size: 1.2rem;
+    line-height: 1.6;
+    color: #555;
+    max-width: 800px;
+    text-align: center;
+    margin-bottom: 30px;
+  }
+  
+  /* Style for grammar lesson sections */
+  .grammar-section {
+    background-color: #fff;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 900px;
+  }
+  
+  /* Section title */
+  .grammar-section h2 {
+    font-size: 2rem;
+    color: #0077b6;
+    margin-bottom: 15px;
+  }
+  
+  /* Paragraph for explanations or lessons */
+  .grammar-section p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #444;
+  }
+  
+  /* Buttons or links for navigation or next steps */
+  .grammar-section .btn {
+    padding: 10px 20px;
+    font-size: 1rem;
+    background-color: #0077b6;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 5px;
+    display: inline-block;
+    margin-top: 15px;
+    transition: background-color 0.3s ease;
+  }
+  
+  .grammar-section .btn:hover {
+    background-color: #005f8b;
+  }
+  
+  /* Styling for a list of grammar rules or steps */
+  .grammar-list {
+    list-style-type: decimal;
+    padding-left: 20px;
+    margin-top: 20px;
+  }
+  
+  .grammar-list li {
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+    color: #555;
+  }
+  
+  /* Responsive design for smaller screens */
+  @media (max-width: 768px) {
+    .grammar-container h1 {
+      font-size: 2rem;
+    }
+  
+    .grammar-container p {
+      font-size: 1rem;
+    }
+  
+    .grammar-section {
+      width: 100%;
+      margin-bottom: 15px;
+    }
+  }
+  
